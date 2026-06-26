@@ -2,178 +2,198 @@
 
 # UNIDECA
 
-**Web3 Business Partner · AI-Driven Development Studio · Global Growth Builder**
+### Web3 Infrastructure & Market-Entry Partner
 
-We build, launch, and scale digital products across Web3, AI, healthcare, marketing, and global business infrastructure.
+**We help global Web3 projects build infrastructure, enter markets, and scale with sustainable growth.**
+
+<br />
+
+[![Website](https://img.shields.io/badge/Website-unideca.com-111111?style=for-the-badge)](https://unideca.com)
+[![Linktree](https://img.shields.io/badge/LinkTree-unideca-43E55E?style=for-the-badge)](https://linktr.ee/unideca)
+[![Telegram](https://img.shields.io/badge/Inquiries-@unideca__cs__bot-2CA5E0?style=for-the-badge\&logo=telegram\&logoColor=white)](https://t.me/unideca_cs_bot)
+
+<br />
+
+![Web3](https://img.shields.io/badge/Web3-Infrastructure-7C3AED?style=flat-square)
+![Market Entry](https://img.shields.io/badge/Market-Entry-2563EB?style=flat-square)
+![Tokenomics](https://img.shields.io/badge/Tokenomics-Strategy-F59E0B?style=flat-square)
+![Listing](https://img.shields.io/badge/CEX%20%2F%20DEX-Listing-10B981?style=flat-square)
+![Growth](https://img.shields.io/badge/Global-Growth-E11D48?style=flat-square)
 
 </div>
 
 ---
 
-## About Unideca
+## Who We Are
 
-**Unideca** is a technology and business development company focused on building practical digital infrastructure for fast-growing projects and companies.
+**UNIDECA** is a Web3 infrastructure and market-entry partner supporting blockchain projects across strategy, product, listing preparation, marketing, and global expansion.
 
-We work across product planning, web development, platform development, blockchain infrastructure, AI-assisted production, marketing operations, and global business expansion.
+We work with Web3 teams that need more than short-term exposure.
+Our focus is on building the foundation required for **real traction, sustainable growth, and long-term market presence**.
 
-Our work is not limited to writing code.
-We connect strategy, product, technology, content, and execution into one integrated workflow.
+---
+
+## UNIDECA at a Glance
+
+<table>
+  <tr>
+    <td align="center"><strong>15+ Years</strong><br />Cross-industry experience</td>
+    <td align="center"><strong>Web3 Focused</strong><br />Token, listing, growth</td>
+    <td align="center"><strong>Global Network</strong><br />Korea & worldwide expansion</td>
+    <td align="center"><strong>Execution Driven</strong><br />Strategy to market delivery</td>
+  </tr>
+</table>
 
 ---
 
 ## What We Do
 
-### Product & Platform Development
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <h3>Strategy</h3>
+      <p>Tokenomics, positioning, vesting design, business modeling, and market-entry planning.</p>
+    </td>
+    <td width="25%" valign="top">
+      <h3>Product</h3>
+      <p>Web3 dApps, wallets, websites, admin systems, branding, and investor-facing materials.</p>
+    </td>
+    <td width="25%" valign="top">
+      <h3>Market</h3>
+      <p>Korea and global market entry, CEX/DEX listing preparation, liquidity coordination.</p>
+    </td>
+    <td width="25%" valign="top">
+      <h3>Growth</h3>
+      <p>Community campaigns, PR, KOL activation, partnerships, and business development.</p>
+    </td>
+  </tr>
+</table>
 
-We design and develop scalable web services, landing pages, admin systems, internal tools, and business platforms.
+---
 
-* Corporate websites
-* Project landing pages
-* Web applications
-* Admin dashboards
-* Reservation and inquiry systems
-* Internal operation tools
-* Healthcare and clinic platforms
-* AI-assisted content and document systems
+## Full-Cycle Web3 Execution
 
-### Web3 & Blockchain Infrastructure
+```txt
+┌──────────────┐      ┌──────────────┐      ┌──────────────┐      ┌──────────────┐
+│    PLAN      │  →   │    BUILD     │  →   │    LAUNCH    │  →   │    SCALE     │
+├──────────────┤      ├──────────────┤      ├──────────────┤      ├──────────────┤
+│ Strategy     │      │ Product      │      │ Listing      │      │ Growth       │
+│ Tokenomics   │      │ Website      │      │ Community    │      │ Partnership  │
+│ Positioning  │      │ dApp / Tools │      │ Marketing    │      │ Expansion    │
+└──────────────┘      └──────────────┘      └──────────────┘      └──────────────┘
+```
 
-We support blockchain and Web3 projects from early-stage preparation to market expansion.
-
-* Token project websites
-* Smart contract repositories
-* Token ecosystem planning
-* Exchange listing preparation
-* Community and marketing infrastructure
-* Investor-facing materials
-* Web3 business development support
-
-### AI-Assisted Business Production
-
-We use AI tools to accelerate planning, development, documentation, design prototyping, and multilingual content production.
-
-* AI-assisted development workflow
-* Proposal and company profile production
-* Presentation-to-web conversion
-* HTML-based slide and PDF generation
-* Multilingual localization
-* SEO, AEO, and GEO-ready content structure
-
-### Global Marketing & Business Development
-
-We support projects that need growth, exposure, partnerships, and global execution.
-
-* PR and marketing operation
-* Community management
-* Partnership outreach
-* Business development support
-* KOL and media campaign planning
-* Project onboarding and expansion strategy
+UNIDECA supports the entire lifecycle of Web3 business execution — from early strategy to product delivery, market launch, and global expansion.
 
 ---
 
 ## Core Capabilities
 
+| Category                     | Capabilities                                                                                                         |
+| ---------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| **Strategy & Token Design**  | Tokenomics architecture, vesting schedule design, ecosystem planning, business model structuring, investor narrative |
+| **Product & Infrastructure** | Web3 dApp development, wallet systems, token utility systems, websites, admin dashboards, internal tools             |
+| **Market Entry & Listing**   | Korea market entry, global expansion, CEX/DEX listing preparation, liquidity and market-making coordination          |
+| **Growth & Partnership**     | PR, media campaigns, community growth, KOL planning, strategic partnership introductions, offline networking         |
+| **AI-Assisted Production**   | Documentation, proposal production, multilingual content, HTML-based slides, PDF/PPTX workflows                      |
+
+---
+
+## Market-Entry Framework
+
 ```txt
-Strategy     → Product Planning / Business Modeling / Growth Direction
-Development  → Web / Platform / Admin / API / Blockchain
-AI Workflow  → Automation / Documentation / Content / Design Production
-Web3         → Token / Listing / Community / Ecosystem / Partnership
-Marketing    → PR / KOL / Media / Global Expansion
+Project Readiness
+      ↓
+Token & Ecosystem Strategy
+      ↓
+Product / Website / Materials
+      ↓
+Community & PR Activation
+      ↓
+CEX / DEX Listing Preparation
+      ↓
+Liquidity, Partnerships & Global Growth
 ```
 
 ---
 
-## Technology Stack
+## Why UNIDECA
 
-### Frontend
+<table>
+  <tr>
+    <td valign="top">
+      <strong>Experienced Team</strong><br />
+      15+ years of experience across blockchain, digital assets, technology, branding, marketing, and business development.
+    </td>
+    <td valign="top">
+      <strong>End-to-End Execution</strong><br />
+      From strategy and product to market entry, listing preparation, and growth operations.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong>Korea & Global Access</strong><br />
+      Strategic networks across communities, exchanges, investors, media, partners, and offline business channels.
+    </td>
+    <td valign="top">
+      <strong>Business-First Development</strong><br />
+      Technology, content, design, and campaigns are built around real market goals and operational needs.
+    </td>
+  </tr>
+</table>
+
+---
+
+## Focus Areas
 
 ```txt
-React · Next.js · TypeScript · Tailwind CSS · Vite
-```
-
-### Backend
-
-```txt
-Node.js · NestJS · REST API · PostgreSQL · MySQL
-```
-
-### Blockchain
-
-```txt
-Solidity · ERC-20 · Smart Contracts · Web3 Integration
-```
-
-### Infrastructure & Tools
-
-```txt
-GitHub · Cloudflare · Vercel · Fly.io · Docker · Supabase
-```
-
-### AI & Production Workflow
-
-```txt
-ChatGPT · Claude · Codex · Gemini · AI-assisted Documentation · HTML-to-PDF/PPTX
+Web3 Infrastructure   ████████████████████
+Market Entry          ████████████████████
+Exchange Readiness    ██████████████████
+Community Growth      █████████████████
+Business Development  ███████████████████
+AI-Driven Production  ████████████████
 ```
 
 ---
 
-## Project Areas
+## Current Collaboration
 
-### Web3 Projects
+We are currently collaborating with multiple Web3 teams to support market entry, listing preparation, business development, and ecosystem growth.
 
-We build websites, documentation, token materials, and technical infrastructure for blockchain and token-based projects.
-
-### Healthcare Platforms
-
-We develop medical service platforms, clinic websites, reservation flows, treatment pages, and patient-facing digital experiences.
-
-### Corporate & Brand Websites
-
-We create modern websites and digital profiles for companies that need credibility, clarity, and conversion.
-
-### Internal Business Systems
-
-We build lightweight internal tools that help teams manage operations, projects, inquiries, schedules, and content.
-
-### AI-Enhanced Production
-
-We use AI to improve execution speed across planning, writing, coding, design drafting, translation, and documentation.
+Our goal is to help projects capture real market share and establish stronger positions across Korea and global markets.
 
 ---
 
-## Our Development Philosophy
+## Quick Links
 
-We believe a good product should be:
+<table>
+  <tr>
+    <td><strong>Website</strong></td>
+    <td><a href="https://unideca.com">unideca.com</a></td>
+  </tr>
+  <tr>
+    <td><strong>LinkTree</strong></td>
+    <td><a href="https://linktr.ee/unideca">linktr.ee/unideca</a></td>
+  </tr>
+  <tr>
+    <td><strong>Inquiries</strong></td>
+    <td><a href="https://t.me/unideca_cs_bot">@unideca_cs_bot</a></td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+
+### UNIDECA
+
+**Web3 Infrastructure · Market Entry · Product Execution · Growth Enablement**
+
+<br />
 
 ```txt
-Clear      → Easy to understand
-Fast       → Optimized for users and search engines
-Scalable   → Ready to grow with the business
-Useful     → Built around real operational needs
-Credible   → Designed to support trust and conversion
-```
-
-Technology is only valuable when it solves real business problems.
-That is why we approach every project from both a development and business perspective.
-
----
-
-## Repository Policy
-
-Most repositories in this organization are private due to client confidentiality, business strategy, and project security.
-
-Public repositories may include selected open-source resources, smart contract examples, company materials, or sanitized technical references.
-
----
-
-## Contact
-
-For business, partnership, or project inquiries:
-
-```txt
-Unideca
-Web3 · AI · Development · Marketing · Global Business
+BUILD THE FOUNDATION. ENTER THE MARKET. SCALE THE ECOSYSTEM.
 ```
 
 </div>
